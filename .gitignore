@@ -1,0 +1,20 @@
+# Banco de dados local
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Sistema operacional
+.DS_Store
+
+# Arquivos temporários
+*.log
+*.tmp
+os
